@@ -18,6 +18,9 @@ public class Producto {
     @Column(length = 500)
     private String descripcion;
 
+    @Column(length = 500)
+    private String imagenUrl;
+
     @Column(nullable = false, precision = 12, scale = 2)
     private BigDecimal precio;
 
@@ -38,6 +41,8 @@ public class Producto {
     public BigDecimal getPrecio() { return precio; }
     public Integer getStock() { return stock; }
     public LocalDateTime getFechaCreacion() { return fechaCreacion; }
+    public String getImagenUrl() { return imagenUrl; }
+
 
     public void setId(Long id) { this.id = id; }
     public void setNombre(String nombre) { this.nombre = nombre; }
@@ -45,4 +50,5 @@ public class Producto {
     public void setPrecio(BigDecimal precio) { this.precio = precio; }
     public void setStock(Integer stock) { this.stock = stock; }
     public void setFechaCreacion(LocalDateTime fechaCreacion) { this.fechaCreacion = fechaCreacion; }
+    public void setImagenUrl(String imagenUrl) { this.imagenUrl = imagenUrl; }
 }

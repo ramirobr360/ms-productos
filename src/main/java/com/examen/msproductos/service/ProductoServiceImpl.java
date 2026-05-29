@@ -23,6 +23,7 @@ public class ProductoServiceImpl implements ProductoService {
         Producto p = new Producto();
         p.setNombre(req.nombre());
         p.setDescripcion(req.descripcion());
+        p.setImagenUrl(req.imagenUrl());
         p.setPrecio(req.precio());
         p.setStock(req.stock());
         Producto saved = repo.save(p);
@@ -45,6 +46,7 @@ public class ProductoServiceImpl implements ProductoService {
         Producto p = repo.findById(id).orElseThrow(() -> new NotFoundException("Producto no encontrado"));
         p.setNombre(req.nombre());
         p.setDescripcion(req.descripcion());
+        p.setImagenUrl(req.imagenUrl());
         p.setPrecio(req.precio());
         p.setStock(req.stock());
         Producto saved = repo.save(p);
@@ -62,6 +64,7 @@ public class ProductoServiceImpl implements ProductoService {
                 p.getId(),
                 p.getNombre(),
                 p.getDescripcion(),
+                p.getImagenUrl(),
                 p.getPrecio(),
                 p.getStock(),
                 p.getFechaCreacion()

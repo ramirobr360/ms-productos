@@ -8,6 +8,7 @@ import java.math.BigDecimal;
 public record ProductoRequest(
         @NotBlank String nombre,
         String descripcion,
+        String imagenUrl,
         @NotNull @Min(1) BigDecimal precio,
         @NotNull @Min(0) Integer stock
 ) {}

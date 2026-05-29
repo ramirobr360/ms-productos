@@ -7,6 +7,7 @@ public record ProductoResponse(
         Long id,
         String nombre,
         String descripcion,
+        String imagenUrl,
         BigDecimal precio,
         Integer stock,
         LocalDateTime fechaCreacion
